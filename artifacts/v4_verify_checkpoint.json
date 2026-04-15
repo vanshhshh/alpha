@@ -1,0 +1,15 @@
+{
+  "next_generation": 2,
+  "archive": [],
+  "population": [
+    "(rank(delay((volume / ts_mean(volume, 5)), 10)) + rank(ts_rank(ts_mean(returns, 5), 10)))",
+    "(rank(ts_rank(low, 10)) + rank(ts_rank((vwap / ts_mean(vwap, 15)), 15)))",
+    "(rank(ts_rank((volume / adv20), 15)) + rank(delta(ts_std_dev(returns, 10), 10)))",
+    "rank((delay((volume / ts_mean((volume / ts_mean(volume, 5)), 5)), 10) + ts_rank(adv50, 5)))",
+    "rank((delay((volume / ts_mean(volume, 5)), 10) + ts_rank(volume, 5)))",
+    "(rank(ts_rank(ts_mean(returns, 5), 15)) + rank(ts_std_dev(ts_std_dev(returns, 10), 10)))",
+    "rank((delay((volume / ts_mean(volume, 5)), 3) + ts_rank(volume, 6)))",
+    "rank((ts_rank(adv50, 5) + ts_std_dev(returns, 15)))",
+    "(rank(ts_rank(low, 10)) + rank(delay((close / ts_mean(close, 3)), 15)))"
+  ]
+}

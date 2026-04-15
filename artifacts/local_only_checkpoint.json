@@ -1,0 +1,42 @@
+{
+  "next_generation": 12,
+  "archive": [
+    "(rank((returns / ts_mean((close / ts_mean(returns, 10)), 10))) + rank(ts_mean(((close / ts_mean(close, 10)) / ts_mean(close, 10)), 15)))",
+    "(rank((zscore(((volume / ts_mean(volume, 3)) / ts_mean(close, 10))) + ts_mean((close / ts_mean(close, 10)), 5))) + rank(delay((volume / ts_mean(volume, 5)), 10)))",
+    "(rank((zscore(((volume / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_mean(close, 11)), 5))) + rank(delta(((volume / ts_mean(volume, 5)) / ts_mean(close, 10)), 5)))",
+    "(rank((returns / ts_mean(returns, 10))) + rank(ts_mean(((close / ts_mean(close, 10)) / ts_mean(close, 10)), 15)))",
+    "(rank(zscore(((volume / ts_mean(volume, 5)) / ts_mean(close, 10)))) + rank(delta(returns, 15)))",
+    "(rank((zscore(((volume / ts_mean(volume, 5)) / ts_mean(close, 10))) + ts_rank(((volume / ts_mean(volume, 5)) / ts_mean(close, 10)), 5))) + rank(delay((volume / ts_mean(volume, 5)), 8)))",
+    "(rank(ts_std_dev(((close / ts_mean(close, 5)) / ts_mean(close, 11)), 15)) + rank(ts_rank(ts_mean((volume / ts_mean(volume, 5)), 5), 10)))",
+    "(rank(ts_rank((close / ts_mean(close, 10)), 10)) + rank(ts_std_dev(((close / ts_mean(close, 3)) / ts_mean(close, 10)), 15)))",
+    "rank((zscore(((volume / ts_mean(volume, 5)) / ts_mean(close, 10))) + ts_std_dev((close / ts_mean(close, 10)), 3)))",
+    "(rank(zscore(((volume / ts_mean(volume, 5)) / ts_mean(close, 10)))) + rank(ts_rank((close / ts_mean(close, 10)), 3)))",
+    "(rank((returns / ts_mean(returns, 15))) + rank(ts_mean(((ts_std_dev(returns, 10) / ts_mean(close, 10)) / ts_mean(close, 10)), 15)))",
+    "(rank(ts_std_dev((close / ts_mean(close, 10)), 5)) + rank((zscore(((volume / ts_mean(volume, 5)) / ts_std_dev(close, 10))) + ts_rank((close / ts_mean(close, 10)), 5))))",
+    "(rank((zscore(((volume / ts_mean(volume, 5)) / ts_mean(close, 10))) + ts_rank((close / ts_std_dev(close, 10)), 5))) + rank(delta(volume, 10)))",
+    "(rank((ts_std_dev(((close / ts_mean(close, 3)) / ts_mean(close, 10)), 15) + ts_mean(((close / ts_mean(close, 10)) / ts_mean(close, 10)), 15))) + rank(delta(returns, 3)))",
+    "(rank((zscore(((volume / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_mean(close, 11)), 5))) + rank(delta(ts_mean(returns, 5), 5)))",
+    "(rank((close / ts_mean(returns, 3))) + rank(ts_mean(((close / ts_mean(close, 10)) / ts_mean(close, 10)), 15)))",
+    "rank((ts_mean(((close / ts_mean(close, 10)) / ts_mean(close, 5)), 15) + ts_rank(volume, 3)))"
+  ],
+  "population": [
+    "(rank((zscore(((volume / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_mean(close, 11)), 5))) + rank(delay((volume / ts_mean(volume, 5)), 10)))",
+    "(rank(ts_std_dev(((close / ts_mean(close, 5)) / ts_mean(close, 11)), 15)) + rank(zscore((close / ts_mean(close, 10)))))",
+    "rank((ts_mean(((close / ts_mean(close, 8)) / ts_mean(close, 10)), 5) + ts_mean((((close / ts_mean(close, 10)) / ts_mean(close, 8)) / ts_mean((close / ts_mean(close, 10)), 10)), 5)))",
+    "(rank((zscore(((volume / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_mean(close, 11)), 5))) + rank(delta(((volume / ts_mean(volume, 5)) / ts_mean(close, 10)), 5)))",
+    "(rank((zscore(((volume / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_std_dev(close, 11)), 5))) + rank(ts_rank(ts_mean(returns, 5), 10)))",
+    "(rank((zscore(((ts_mean(returns, 5) / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_mean(close, 13)), 5))) + rank(delay((volume / ts_mean(volume, 5)), 10)))",
+    "(rank(ts_std_dev(((ts_std_dev(returns, 10) / ts_mean(close, 5)) / ts_std_dev(close, 11)), 15)) + rank(ts_rank(((close / ts_mean(close, 3)) / ts_mean(close, 10)), 5)))",
+    "(rank((zscore(((volume / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_mean(close, 11)), 5))) + rank(ts_rank(returns, 3)))",
+    "(rank((zscore(((volume / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((returns / ts_mean(close, 11)), 5))) + rank(ts_mean((volume / ts_mean(volume, 5)), 10)))",
+    "(rank((zscore(((volume / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_mean(close, 11)), 5))) + rank(zscore(ts_std_dev(returns, 10))))",
+    "(rank(ts_std_dev(((volume / ts_mean(close, 5)) / ts_mean(close, 11)), 16)) + rank(ts_mean(((close / ts_mean(close, 8)) / ts_mean((close / ts_mean(close, 9)), 10)), 5)))",
+    "(rank(ts_std_dev(((close / ts_mean(close, 5)) / ts_mean(close, 11)), 16)) + rank(ts_mean(((close / ts_mean(returns, 8)) / ts_mean((close / ts_mean(close, 10)), 3)), 5)))",
+    "(rank(ts_std_dev(((close / ts_mean(close, 5)) / ts_std_dev(close, 11)), 15)) + rank(ts_std_dev((volume / ts_mean(volume, 5)), 10)))",
+    "(rank(ts_std_dev(((close / ts_mean(close, 5)) / ts_std_dev(close, 11)), 15)) + rank(ts_std_dev(ts_std_dev(returns, 10), 5)))",
+    "(rank(ts_std_dev(((close / ts_mean(close, 3)) / ts_rank(close, 11)), 15)) + rank(ts_mean(((close / ts_mean(close, 3)) / ts_mean(close, 10)), 5)))",
+    "(rank((zscore(((returns / ts_mean(volume, 7)) / ts_mean(close, 10))) + ts_rank((close / ts_mean(close, 11)), 5))) + rank(ts_rank(ts_mean(returns, 5), 15)))",
+    "(rank(ts_std_dev(((close / ts_mean(close, 5)) / ts_mean(close, 11)), 16)) + rank(delay((close / ts_mean(close, 10)), 15)))",
+    "rank((ts_std_dev(((close / ts_mean(close, 5)) / ts_std_dev(close, 11)), 15) + ts_mean(((close / ts_mean((close / ts_mean(close, 10)), 3)) / ts_mean(close, 10)), 5)))"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "candidate_count": 2,
+  "avg_abs_correlation": 0.011747347549349228,
+  "max_abs_correlation": 0.011747347549349228,
+  "top_pairs": [
+    {
+      "left_expression": "rank((stddev(returns, 5) / ts_mean(stddev(returns, 5), 20)))",
+      "right_expression": "rank((stddev(high, 5) / stddev(stddev(low, 5), 10)))",
+      "correlation": 0.011747347549349228
+    }
+  ]
+}

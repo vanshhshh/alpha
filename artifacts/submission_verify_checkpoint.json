@@ -1,0 +1,14 @@
+{
+  "next_generation": 2,
+  "archive": [],
+  "population": [
+    "rank(stddev(returns, 5))",
+    "rank((close - ts_mean(open, 20)))",
+    "rank(ts_rank((returns - ts_delay(open, 60)), 10))",
+    "rank(ts_rank((returns - ts_delay(close, 10)), 20))",
+    "rank((stddev(high, 60) / stddev(stddev(high, 60), 60)))",
+    "rank((stddev(returns, 5) / ts_max(stddev(returns, 5), 10)))",
+    "rank(ts_rank((close - ts_mean(close, 10)), 20))",
+    "rank(ts_rank((close - ts_delay(close, 60)), 10))"
+  ]
+}

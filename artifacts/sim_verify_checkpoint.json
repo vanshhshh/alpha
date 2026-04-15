@@ -1,0 +1,11 @@
+{
+  "next_generation": 2,
+  "archive": [],
+  "population": [
+    "rank(stddev(returns, 60))",
+    "rank(ts_rank(low, 20))",
+    "rank((-(vwap - ts_mean(vwap, 60))))",
+    "rank((-(open - stddev(vwap, 60))))",
+    "rank(stddev(close, 20))"
+  ]
+}

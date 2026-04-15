@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alpha-engine"
+version = "0.1.0"
+description = "Production-grade alpha generation engine using Ollama, genetic search, and advanced fitness scoring."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "scikit-learn>=1.5",
+    "yfinance>=0.2.40",
+    "openai>=1.0.0",
+    "transformers>=4.40.0",
+    "trl>=0.8.0",
+    "torch>=2.0.0",
+]
+
+[tool.setuptools]
+packages = ["alpha_engine"]

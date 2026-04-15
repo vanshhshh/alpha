@@ -1,0 +1,17 @@
+{
+  "next_generation": 3,
+  "archive": [
+    "(rank(ts_rank(volume_spike, 5)) + delay(rank((ts_std_dev(momentum_signal, 5) / rank(ts_std_dev(volume_spike, 15)))), 3))",
+    "rank((volume / ts_mean(volume, 3)))",
+    "rank(((volume / ts_mean(volume, 5)) * ts_std_dev(returns, 10)))",
+    "((zscore((rank(ts_rank(ts_min(volume_spike, 15), 5)) * rank(ts_std_dev(momentum_signal, 5)))) * rank(ts_std_dev(volume, 5))) + rank(ts_rank(volatility_regime, 10)))",
+    "(rank(ts_max(returns, 3)) - rank(ts_min(volume_spike, 10)))"
+  ],
+  "population": [
+    "(rank(ts_rank(volume_spike, 5)) + delay(rank((ts_std_dev(momentum_signal, 5) / rank(ts_std_dev(volume_spike, 15)))), 3))",
+    "rank((volume / ts_mean(volume, 3)))",
+    "rank(((volume / ts_mean(volume, 5)) * ts_std_dev(returns, 10)))",
+    "((zscore((rank(ts_rank(ts_min(volume_spike, 15), 5)) * rank(ts_std_dev(momentum_signal, 5)))) * rank(ts_std_dev(volume, 5))) + rank(ts_rank(volatility_regime, 10)))",
+    "(rank(ts_max(returns, 3)) - rank(ts_min(volume_spike, 10)))"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "next_generation": 2,
+  "archive": [
+    "rank((((volume > adv20)) ? ts_rank(volume, 20) : covariance(rank(close), rank(volume), 10)))"
+  ],
+  "population": [
+    "rank((((volume > adv20)) ? (ts_max(high, 60) - ts_min(low, 60)) : sign(delta(returns, 10))))",
+    "rank((((volume > adv20)) ? ts_rank(returns, 60) : stddev((volume / adv20), 10)))",
+    "rank(ts_max(returns, 20))",
+    "rank((((close > vwap)) ? (volume / returns) : (ts_max(high, 5) - ts_min(low, 5))))",
+    "rank((((volume > adv20)) ? (volume / adv20) : sign(covariance(close, volume, 60))))",
+    "rank((stddev(returns, 20) + ts_rank(returns, 5)))",
+    "rank((((close > vwap)) ? stddev(returns, 20) : ts_rank(volume, 10)))"
+  ]
+}

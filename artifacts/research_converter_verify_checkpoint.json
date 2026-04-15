@@ -1,0 +1,7 @@
+{
+  "next_generation": 1,
+  "archive": [],
+  "population": [
+    "rank(((volume / ts_mean(volume, 60)) * returns))"
+  ]
+}

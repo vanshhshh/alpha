@@ -1,0 +1,30 @@
+{
+  "next_generation": 2,
+  "archive": [],
+  "population": [
+    "(rank(((close / vwap) + zscore(((adv50 / ts_mean(close, 10)) / adv20)))) + rank(ts_rank(ts_mean(returns, 5), 15)))",
+    "(rank(ts_rank(vwap, 10)) + rank(ts_rank(ts_rank(returns, 5), 5)))",
+    "(rank((delay((volume / ts_mean(volume, 5)), 10) + ts_rank(volume, 5))) + rank(ts_std_dev((close / ts_mean(close, 10)), 3)))",
+    "(rank(ts_rank(vwap, 10)) + rank(ts_rank(ts_std_dev(returns, 5), 5)))",
+    "(rank(ts_rank(ts_mean(returns, 5), 15)) + rank((delay((volume / ts_mean(volume, 4)), 10) + ts_rank(volume, 5))))",
+    "(rank(delta(high, 5)) + rank(ts_std_dev(((high - low) / vwap), 10)))",
+    "rank((ts_rank(vwap, 10) + ts_rank(ts_mean(ts_std_dev(returns, 10), 5), 15)))",
+    "rank((ts_rank(vwap, 10) + ts_rank(ts_mean(returns, 5), 5)))",
+    "(rank(zscore((volume / adv50))) + rank(ts_rank((vwap / ts_std_dev(vwap, 3)), 3)))",
+    "rank(((low / ts_mean(low, 15)) + delta(adv20, 2)))",
+    "rank(((low / ts_mean(low, 15)) + delta((volume / ts_mean(volume, 5)), 3)))",
+    "rank((ts_rank((vwap / ts_mean(vwap, 15)), 15) + ts_std_dev((close / ts_mean(close, 10)), 3)))",
+    "(rank(ts_rank(ts_std_dev(returns, 10), 15)) + rank(ts_rank(ts_mean(returns, 5), 10)))",
+    "rank((ts_rank(returns, 10) + ts_rank(ts_mean(returns, 15), 5)))",
+    "(rank(ts_std_dev(ts_mean(returns, 5), 3)) + rank(ts_rank((vwap / ts_mean(vwap, 10)), 10)))",
+    "(rank(ts_rank(returns, 10)) + rank(ts_std_dev(adv50, 3)))",
+    "(rank(((close / vwap) + zscore((volume / adv20)))) + rank(ts_rank(low, 3)))",
+    "(rank(((close / vwap) + zscore((volume / adv20)))) + rank(ts_rank(ts_std_dev(returns, 4), 15)))",
+    "rank((ts_mean((volume / ts_mean(volume, 5)), 15) + ts_rank(volume, 5)))",
+    "rank((ts_rank((volume / ts_mean(volume, 5)), 3) + ts_rank(ts_mean(returns, 5), 5)))",
+    "(rank(ts_rank(high, 5)) + rank(ts_std_dev(close, 3)))",
+    "(rank(ts_rank(vwap, 10)) + rank(delay((close / vwap), 3)))",
+    "rank((ts_rank(adv20, 10) + ts_rank(ts_mean(returns, 5), 7)))",
+    "(rank((low / ts_mean(low, 15))) + rank(delta(adv20, 3)))"
+  ]
+}

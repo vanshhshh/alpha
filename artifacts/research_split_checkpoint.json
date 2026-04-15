@@ -1,0 +1,18 @@
+{
+  "next_generation": 2,
+  "archive": [
+    "rank((zscore(((volume / ts_mean(volume, 5)) / ts_mean(close, 10))) + ts_std_dev((close / ts_mean(close, 10)), 3)))"
+  ],
+  "population": [
+    "rank((zscore(((volume / ts_mean(volume, 5)) / ts_mean(close, 10))) + ts_std_dev((close / ts_mean(close, 10)), 3)))",
+    "(rank(ts_rank(returns, 17)) + rank(ts_rank(ts_mean(returns, 5), 10)))",
+    "(rank(zscore(((close / ts_mean(close, 10)) / ts_mean(close, 8)))) + rank(ts_std_dev((close / ts_mean(close, 10)), 3)))",
+    "(rank(zscore((close / ts_mean(close, 10)))) + rank(ts_std_dev((ts_mean(returns, 15) / ts_mean(close, 10)), 3)))",
+    "(rank(ts_rank(volume, 3)) + rank(ts_rank((close / ts_mean(close, 10)), 15)))",
+    "(rank(ts_rank((close / ts_mean(close, 10)), 15)) + rank(delay((close / ts_mean(close, 10)), 15)))",
+    "(rank(ts_std_dev(volume, 15)) + rank(ts_rank(ts_mean((close / ts_mean(close, 10)), 5), 10)))",
+    "(rank(zscore((close / ts_mean(close, 10)))) + rank(ts_std_dev(((volume / ts_mean(volume, 5)) / ts_std_dev(close, 10)), 3)))",
+    "(rank(ts_rank(returns, 15)) + rank(ts_rank(ts_std_dev(returns, 5), 10)))",
+    "(rank(zscore((close / ts_mean(close, 9)))) + rank(ts_rank(returns, 3)))"
+  ]
+}

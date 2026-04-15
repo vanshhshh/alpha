@@ -1,0 +1,12 @@
+{
+  "next_generation": 2,
+  "archive": [],
+  "population": [
+    "rank(((-(vwap - adv20)) + covariance(rank(close), rank(volume), 60)))",
+    "rank(sign(delta(returns, 20)))",
+    "rank((stddev(returns, 20) * sign(delta(returns, 60))))",
+    "rank((stddev(returns, 60) + ts_rank(close, 20)))",
+    "rank(stddev(returns, 60))",
+    "rank((stddev(close, 20) * sign(delta(returns, 60))))"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "expression": "rank((stddev(returns, 5) / ts_mean(stddev(returns, 5), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.07805080254477749,
+    "train_sharpe": 2.6518047106222227,
+    "test_sharpe": 1.825237475704524,
+    "brain_fitness": 0.07805080254477749,
+    "turnover": 0.4203716814517975,
+    "sub_universe_sharpe": 1.86985011436245
+  },
+  {
+    "expression": "rank((stddev(high, 5) / stddev(stddev(low, 5), 10)))",
+    "concept_tag": "volatility",
+    "fitness": 0.059060358466846784,
+    "train_sharpe": 1.499617107831237,
+    "test_sharpe": 4.318517365672156,
+    "brain_fitness": 0.059060358466846784,
+    "turnover": 0.4818451702594757,
+    "sub_universe_sharpe": 1.29624688614855
+  }
+]

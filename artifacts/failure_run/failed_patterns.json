@@ -1,0 +1,122 @@
+[
+  {
+    "signature": [
+      "close",
+      "rank",
+      "ts_delay",
+      "ts_rank",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank(ts_rank((close - ts_delay(close, 60)), 5))",
+    "concept_tag": "momentum",
+    "fitness": -0.0032552734112855693,
+    "train_sharpe": -0.5300063968997177,
+    "test_sharpe": 0.22684939575300817,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 8,
+      "ts_delay": 4,
+      "ts_rank": 4
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 8
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "ts_mean",
+      "mean_reversion_core",
+      "rank_wrapped"
+    ],
+    "count": 1,
+    "example_expression": "rank((-(close - ts_mean(close, 20))))",
+    "concept_tag": "reversal",
+    "fitness": -0.0022141978109516815,
+    "train_sharpe": -0.3256990216765319,
+    "test_sharpe": 0.25053055111072603,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 8,
+      "ts_mean": 2
+    },
+    "structure_failure_counts": {
+      "mean_reversion_core": 1,
+      "rank_wrapped": 8
+    }
+  },
+  {
+    "signature": [
+      "adv20",
+      "close",
+      "rank",
+      "volume",
+      "vwap",
+      "rank_wrapped",
+      "volume_ratio"
+    ],
+    "count": 1,
+    "example_expression": "rank(((close - vwap) * (volume / adv20)))",
+    "concept_tag": "hybrid",
+    "fitness": 0.0108204606843309,
+    "train_sharpe": 0.5828213182021706,
+    "test_sharpe": 0.7432456313346925,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 8
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 8,
+      "volume_ratio": 1
+    }
+  },
+  {
+    "signature": [
+      "rank",
+      "returns",
+      "stddev",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 1,
+    "example_expression": "rank(stddev(returns, 60))",
+    "concept_tag": "volatility",
+    "fitness": -0.011725657179177345,
+    "train_sharpe": -0.43012071319872763,
+    "test_sharpe": 0.0779989639355505,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 8,
+      "stddev": 1
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 8,
+      "volatility_signal": 1
+    }
+  },
+  {
+    "signature": [
+      "rank",
+      "returns",
+      "ts_mean",
+      "volume",
+      "rank_wrapped"
+    ],
+    "count": 1,
+    "example_expression": "rank(((volume / ts_mean(volume, 10)) * returns))",
+    "concept_tag": "volume",
+    "fitness": 0.008247301108986893,
+    "train_sharpe": -0.2533606113869369,
+    "test_sharpe": 2.208729563184821,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 8,
+      "ts_mean": 2
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 8
+    }
+  }
+]

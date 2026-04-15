@@ -1,0 +1,55 @@
+{
+  "concept_score": {
+    "hybrid": 0.9420546568484253,
+    "momentum": 0.12032451054276339,
+    "reversal": 0.4772018211864615,
+    "volatility": 0.6539010023394007,
+    "volume": -0.19059021957034042
+  },
+  "feature_score": {
+    "adv20": 0.13251932902402927,
+    "close": 0.5888919430689383,
+    "high": 0.9515978917324626,
+    "low": 0.9740508408325449,
+    "open": 0.7162895281523154,
+    "returns": 0.7160276286247526,
+    "volume": 0.637968626357519,
+    "vwap": 0.31907321624610124
+  },
+  "operator_score": {
+    "correlation": 0.35,
+    "covariance": 0.0,
+    "delta": -0.65,
+    "rank": 0.9668568874106929,
+    "sign": 0.0,
+    "stddev": 0.9617868188597138,
+    "ts_delay": 0.34465098596940946,
+    "ts_max": 0.23870268844880893,
+    "ts_mean": 0.7064261342822801,
+    "ts_min": 0.6067055285059788,
+    "ts_rank": 0.5002973604135664
+  },
+  "structure_score": {
+    "correlation_signal": 0.6,
+    "mean_reversion_core": -0.4874960305645082,
+    "momentum_core": -0.20862443531347968,
+    "rank((stddev(high, 5) / ts_max(stddev(vwap, 5), 20)))": -0.7,
+    "rank(correlation(returns, volume, 20))": 0.7,
+    "rank(ts_corr(returns, volume, 10)) * -1": 0.7,
+    "rank(ts_mean((high - ts_min(high, 10)), 20))": 0.7,
+    "rank(ts_rank((close - ts_delay(close, 20)), 60))": 0.5991579999999999,
+    "rank(ts_rank((high - ts_delay(high, 10)), 10))": 0.7,
+    "rank(ts_rank(adv20, 20))": -0.7,
+    "rank(ts_rank(close, 5))": -0.7,
+    "rank(ts_rank(high, 10))": -0.7,
+    "rank(ts_rank(high, 5))": -0.7,
+    "rank(ts_rank(low, 5))": -0.7,
+    "rank(ts_rank(stddev(close, 10), 20))": -0.7,
+    "rank(ts_rank(stddev(high, 5), 20))": -0.7,
+    "rank(ts_rank(volume, 20))": -0.7,
+    "rank(ts_std(returns, 10))": 0.7,
+    "rank_wrapped": 0.6617053536602022,
+    "volatility_signal": 0.9617868188550855,
+    "volume_ratio": -0.65
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "concept_score": {
+    "hybrid": 0.2845574796046793,
+    "momentum": 0.05480896409260232,
+    "reversal": 0.0614302678511218,
+    "volatility": -0.65,
+    "volume": -0.4946950361548573
+  },
+  "feature_score": {
+    "adv20": 0.2845574796046793,
+    "close": 0.08228995795259567,
+    "high": 0.0,
+    "low": 0.0,
+    "open": 0.0,
+    "returns": -0.4946950361548573,
+    "volume": 0.18052274285952347,
+    "vwap": 0.2845574796046793
+  },
+  "operator_score": {
+    "correlation": 0.0,
+    "covariance": 0.0,
+    "delta": 0.0,
+    "rank": -0.015355499084667726,
+    "sign": 0.0,
+    "stddev": -0.65,
+    "ts_delay": 0.05480896409260232,
+    "ts_max": 0.0,
+    "ts_mean": 0.01931333236757818,
+    "ts_min": 0.0,
+    "ts_rank": 0.05480896409260232
+  },
+  "structure_score": {
+    "mean_reversion_core": 0.0614302678511218,
+    "rank_wrapped": -0.015355499084667726,
+    "volatility_signal": -0.65,
+    "volume_ratio": 0.2845574796046793
+  }
+}

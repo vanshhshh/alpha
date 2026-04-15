@@ -1,0 +1,1237 @@
+[
+  {
+    "signature": [
+      "close",
+      "rank",
+      "ts_delay",
+      "ts_rank",
+      "rank_wrapped"
+    ],
+    "count": 16,
+    "example_expression": "rank(ts_rank((close - ts_delay(close, 5)), 20))",
+    "concept_tag": "momentum",
+    "fitness": 0.08243482158162425,
+    "train_sharpe": 3.4419476525225954,
+    "test_sharpe": 1.4181212161183863,
+    "rejection_reason": "overfit_train_test_gap",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_delay": 52,
+      "ts_rank": 121
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 9,
+    "example_expression": "rank((close - ts_mean(vwap, 10)))",
+    "concept_tag": "reversal",
+    "fitness": 0.015049829346742568,
+    "train_sharpe": -0.23183898935432093,
+    "test_sharpe": 2.492203247100933,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "open",
+      "rank",
+      "returns",
+      "stddev",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 7,
+    "example_expression": "rank((stddev(returns, 5) / stddev(stddev(open, 10), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.12720983579427467,
+    "train_sharpe": 3.2032100897160682,
+    "test_sharpe": 0.1879522895202535,
+    "rejection_reason": "failure_signature_repeat",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "low",
+      "rank",
+      "ts_mean",
+      "rank_wrapped"
+    ],
+    "count": 7,
+    "example_expression": "rank((low - ts_mean(close, 10)))",
+    "concept_tag": "reversal",
+    "fitness": 0.050540379244647035,
+    "train_sharpe": 0.9906387889608956,
+    "test_sharpe": 2.6540894192002566,
+    "rejection_reason": "brain_sub_universe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "high",
+      "rank",
+      "stddev",
+      "ts_min",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 6,
+    "example_expression": "rank((stddev(high, 5) / ts_min(stddev(close, 10), 10)))",
+    "concept_tag": "volatility",
+    "fitness": 0.1128183922607454,
+    "train_sharpe": 3.2811978718235455,
+    "test_sharpe": 3.7597295053857565,
+    "rejection_reason": "excessive_crowding",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "low",
+      "rank",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 6,
+    "example_expression": "rank(((low - ts_mean(vwap, 10)) * (vwap - ts_mean(high, 10))))",
+    "concept_tag": "reversal",
+    "fitness": -0.05813778830030207,
+    "train_sharpe": -1.8324972689936025,
+    "test_sharpe": -2.740846779350755,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "high",
+      "rank",
+      "stddev",
+      "ts_mean",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 5,
+    "example_expression": "rank((stddev(high, 5) / ts_mean(stddev(close, 5), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.10056622954696841,
+    "train_sharpe": 3.4799573320212707,
+    "test_sharpe": 2.1315937089786527,
+    "rejection_reason": "excessive_crowding",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "returns",
+      "stddev",
+      "ts_mean",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 5,
+    "example_expression": "rank((stddev(returns, 5) / ts_mean(stddev(high, 5), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.14018086911678942,
+    "train_sharpe": 3.5797224188392427,
+    "test_sharpe": 0.18190163379834265,
+    "rejection_reason": "failure_signature_repeat",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "ts_min",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 5,
+    "example_expression": "rank((low - ts_min(vwap, 20)))",
+    "concept_tag": "reversal",
+    "fitness": -0.00019616401348787927,
+    "train_sharpe": -0.7064571954853818,
+    "test_sharpe": 1.4120606766065071,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "returns",
+      "stddev",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 5,
+    "example_expression": "rank((stddev(returns, 5) / stddev(stddev(low, 5), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.1145805853229239,
+    "train_sharpe": 2.9100833795776464,
+    "test_sharpe": 0.2600087910376269,
+    "rejection_reason": "overfit_train_test_gap",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "low",
+      "rank",
+      "stddev",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 5,
+    "example_expression": "rank((stddev(high, 5) / stddev(stddev(low, 20), 20)))",
+    "concept_tag": "volatility",
+    "fitness": null,
+    "train_sharpe": -999.0,
+    "test_sharpe": -999.0,
+    "rejection_reason": "insufficient_signal_coverage",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 5,
+    "example_expression": "rank((low - ts_mean(vwap, 10)))",
+    "concept_tag": "reversal",
+    "fitness": 0.04667784628379869,
+    "train_sharpe": 0.866425312425864,
+    "test_sharpe": 2.609605589807528,
+    "rejection_reason": "brain_sub_universe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "open",
+      "rank",
+      "stddev",
+      "ts_mean",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 5,
+    "example_expression": "rank((stddev(open, 5) / stddev(ts_mean(high, 10), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.0419507567323754,
+    "train_sharpe": 1.8814597673257323,
+    "test_sharpe": 0.5235730926599865,
+    "rejection_reason": "brain_sub_universe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "rank",
+      "returns",
+      "stddev",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 5,
+    "example_expression": "rank(stddev(returns, 60))",
+    "concept_tag": "volatility",
+    "fitness": null,
+    "train_sharpe": -999.0,
+    "test_sharpe": -999.0,
+    "rejection_reason": "insufficient_signal_coverage",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "ts_delay",
+      "ts_max",
+      "rank_wrapped"
+    ],
+    "count": 5,
+    "example_expression": "rank(ts_max((close - ts_delay(close, 10)), 60))",
+    "concept_tag": "reversal",
+    "fitness": null,
+    "train_sharpe": -999.0,
+    "test_sharpe": -999.0,
+    "rejection_reason": "insufficient_signal_coverage",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_delay": 52,
+      "ts_max": 97
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "ts_max",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank((low - ts_max(vwap, 20)))",
+    "concept_tag": "reversal",
+    "fitness": 0.09206318585324035,
+    "train_sharpe": 1.8111293215516673,
+    "test_sharpe": 2.2496058080619825,
+    "rejection_reason": "excessive_crowding",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_max": 97
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "stddev",
+      "ts_min",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 4,
+    "example_expression": "rank((stddev(close, 10) / ts_min(stddev(close, 10), 10)))",
+    "concept_tag": "volatility",
+    "fitness": 0.03183884031322581,
+    "train_sharpe": 1.7267080782938973,
+    "test_sharpe": -0.33211046638840697,
+    "rejection_reason": "brain_sub_universe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "stddev",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 4,
+    "example_expression": "rank((ts_mean(high, 10) / stddev(stddev(vwap, 10), 20)))",
+    "concept_tag": "volatility",
+    "fitness": -0.0934187477623112,
+    "train_sharpe": -2.2081328907555107,
+    "test_sharpe": 0.4569442310565794,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "open",
+      "rank",
+      "stddev",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 4,
+    "example_expression": "rank((stddev(open, 5) / stddev(stddev(high, 5), 10)))",
+    "concept_tag": "volatility",
+    "fitness": -0.0001632878661452141,
+    "train_sharpe": -1.179626236020356,
+    "test_sharpe": 2.845902274564295,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "returns",
+      "stddev",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 4,
+    "example_expression": "rank((stddev(high, 5) / stddev(stddev(returns, 10), 10)))",
+    "concept_tag": "volatility",
+    "fitness": -0.033631985647286276,
+    "train_sharpe": -2.171965910454093,
+    "test_sharpe": 1.2489509012725926,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "stddev",
+      "vwap",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 4,
+    "example_expression": "rank((stddev(low, 5) / stddev(stddev(vwap, 5), 20)))",
+    "concept_tag": "volatility",
+    "fitness": -0.0006025304179901222,
+    "train_sharpe": -0.5911475447212151,
+    "test_sharpe": 1.0609777109132017,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "rank",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank((vwap - ts_mean(vwap, 20)))",
+    "concept_tag": "reversal",
+    "fitness": 0.018808306795540377,
+    "train_sharpe": 0.03539993637100736,
+    "test_sharpe": 1.7819272802755832,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "open",
+      "rank",
+      "ts_mean",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank((-(low - ts_mean(open, 10))))",
+    "concept_tag": "hybrid",
+    "fitness": -0.04321743867908002,
+    "train_sharpe": -0.7518199075013232,
+    "test_sharpe": -2.5512050129230635,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "ts_min",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank((close - ts_min(vwap, 5)))",
+    "concept_tag": "reversal",
+    "fitness": 0.0064814366357651846,
+    "train_sharpe": 0.4878807840227177,
+    "test_sharpe": 0.5421143935578473,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank((high - ts_mean(vwap, 20)))",
+    "concept_tag": "reversal",
+    "fitness": 0.0074263200619470015,
+    "train_sharpe": -0.27553454198595384,
+    "test_sharpe": 1.549958663888058,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "ts_max",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank(((low - ts_mean(vwap, 10)) * (vwap - ts_max(vwap, 20))))",
+    "concept_tag": "reversal",
+    "fitness": -0.059329109580944075,
+    "train_sharpe": -1.3307558377035253,
+    "test_sharpe": -2.5506628073847932,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_max": 97,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "ts_max",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank(((vwap - ts_max(vwap, 10)) * (vwap - ts_mean(high, 10))))",
+    "concept_tag": "reversal",
+    "fitness": -0.05097248652990885,
+    "train_sharpe": -1.0804542372643218,
+    "test_sharpe": -2.6796047766908972,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_max": 97,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "open",
+      "rank",
+      "ts_delay",
+      "ts_rank",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank(ts_rank((close - ts_delay(open, 10)), 10))",
+    "concept_tag": "momentum",
+    "fitness": 0.09016909657091784,
+    "train_sharpe": 2.3662277321557053,
+    "test_sharpe": 3.9043499261768613,
+    "rejection_reason": "excessive_crowding",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_delay": 52,
+      "ts_rank": 121
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "ts_mean",
+      "mean_reversion_core",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank((-(close - ts_mean(close, 20))))",
+    "concept_tag": "reversal",
+    "fitness": -0.016811346906589114,
+    "train_sharpe": 0.0013101698649752253,
+    "test_sharpe": -1.8087138045738953,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "mean_reversion_core": 4,
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "low",
+      "rank",
+      "ts_mean",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank(((close - ts_mean(low, 10)) * (close - ts_mean(vwap, 20))))",
+    "concept_tag": "reversal",
+    "fitness": -0.005241283729967774,
+    "train_sharpe": -0.2518401903803283,
+    "test_sharpe": -0.8810750983922084,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "rank",
+      "returns",
+      "ts_mean",
+      "volume",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank(((volume / ts_mean(volume, 10)) * returns))",
+    "concept_tag": "volume",
+    "fitness": 0.013645629823084532,
+    "train_sharpe": 0.563280945852606,
+    "test_sharpe": 1.6943912833410262,
+    "rejection_reason": "brain_turnover_too_high",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "returns",
+      "ts_delay",
+      "ts_rank",
+      "rank_wrapped"
+    ],
+    "count": 4,
+    "example_expression": "rank(ts_rank((returns - ts_delay(close, 10)), 5))",
+    "concept_tag": "momentum",
+    "fitness": -0.01758716133083471,
+    "train_sharpe": -0.03950622916302235,
+    "test_sharpe": -2.94852991262853,
+    "rejection_reason": "brain_turnover_too_high",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_delay": 52,
+      "ts_rank": 121
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "rank",
+      "returns",
+      "stddev",
+      "ts_min",
+      "volume",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((stddev(volume, 5) / ts_min(stddev(returns, 10), 20)))",
+    "concept_tag": "volatility",
+    "fitness": -0.045908664198136,
+    "train_sharpe": -2.6712284044566736,
+    "test_sharpe": 4.639150849790429,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "stddev",
+      "ts_min",
+      "volume",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((stddev(volume, 20) / ts_min(stddev(high, 10), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.046365786249779266,
+    "train_sharpe": 0.4339104840889504,
+    "test_sharpe": 2.2085112612413837,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "low",
+      "rank",
+      "stddev",
+      "ts_mean",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((ts_mean(high, 5) / stddev(stddev(low, 5), 20)))",
+    "concept_tag": "volatility",
+    "fitness": -0.04987908463491384,
+    "train_sharpe": -1.640759294366891,
+    "test_sharpe": 0.741823709958448,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "ts_max",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 3,
+    "example_expression": "rank((close - ts_max(vwap, 10)))",
+    "concept_tag": "reversal",
+    "fitness": 0.03056964749093562,
+    "train_sharpe": 0.46237340637747537,
+    "test_sharpe": 2.773123044620717,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_max": 97
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "stddev",
+      "vwap",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((stddev(high, 10) / stddev(stddev(vwap, 10), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.06109666218580858,
+    "train_sharpe": 3.1488105309280683,
+    "test_sharpe": -0.4429280913082287,
+    "rejection_reason": "weak_test_sharpe",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "rank",
+      "stddev",
+      "vwap",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((stddev(close, 10) / stddev(stddev(vwap, 10), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.017757440939754357,
+    "train_sharpe": 1.5967545082411183,
+    "test_sharpe": -0.6013804363294173,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "low",
+      "rank",
+      "stddev",
+      "ts_min",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((stddev(low, 5) / ts_min(stddev(close, 20), 20)))",
+    "concept_tag": "volatility",
+    "fitness": null,
+    "train_sharpe": -999.0,
+    "test_sharpe": -999.0,
+    "rejection_reason": "insufficient_signal_coverage",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "returns",
+      "stddev",
+      "ts_mean",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((ts_mean(returns, 5) / stddev(stddev(low, 5), 20)))",
+    "concept_tag": "volatility",
+    "fitness": 0.10160204004444183,
+    "train_sharpe": 2.903444135425801,
+    "test_sharpe": 2.639004539851205,
+    "rejection_reason": "excessive_crowding",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "open",
+      "rank",
+      "ts_max",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 3,
+    "example_expression": "rank((open - ts_max(vwap, 10)))",
+    "concept_tag": "reversal",
+    "fitness": 0.021472262143861543,
+    "train_sharpe": 0.6763097814508431,
+    "test_sharpe": 1.7988780584470463,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_max": 97
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "open",
+      "rank",
+      "ts_min",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 3,
+    "example_expression": "rank((open - ts_min(vwap, 10)))",
+    "concept_tag": "reversal",
+    "fitness": -0.013544439011930563,
+    "train_sharpe": -1.3909791146353012,
+    "test_sharpe": 0.13305698943389413,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "ts_max",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 3,
+    "example_expression": "rank((vwap - ts_max(high, 10)))",
+    "concept_tag": "reversal",
+    "fitness": 0.09857729086541325,
+    "train_sharpe": 1.8691556508089684,
+    "test_sharpe": 3.00735941426839,
+    "rejection_reason": "brain_sub_universe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_max": 97
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "stddev",
+      "ts_min",
+      "vwap",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((stddev(high, 5) / ts_min(stddev(vwap, 20), 10)))",
+    "concept_tag": "volatility",
+    "fitness": 0.09340012520552116,
+    "train_sharpe": 3.0461041840359178,
+    "test_sharpe": 1.9623308599050189,
+    "rejection_reason": "excessive_crowding",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_min": 117
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "open",
+      "rank",
+      "stddev",
+      "vwap",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((stddev(open, 10) / stddev(stddev(vwap, 20), 10)))",
+    "concept_tag": "volatility",
+    "fitness": -0.029886984367203016,
+    "train_sharpe": -0.8629885498236766,
+    "test_sharpe": -2.497834563047269,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "high",
+      "rank",
+      "stddev",
+      "ts_mean",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((ts_mean(high, 5) / ts_mean(stddev(high, 10), 10)))",
+    "concept_tag": "volatility",
+    "fitness": -0.05610450744268724,
+    "train_sharpe": -1.6426492813658964,
+    "test_sharpe": 0.575643543307795,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "ts_rank",
+      "vwap",
+      "rank_wrapped"
+    ],
+    "count": 3,
+    "example_expression": "rank((low - ts_rank(vwap, 5)))",
+    "concept_tag": "hybrid",
+    "fitness": -0.5128605083786544,
+    "train_sharpe": -4.949433727041002,
+    "test_sharpe": 0.7826231460803178,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_rank": 121
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "adv20",
+      "high",
+      "rank",
+      "stddev",
+      "ts_max",
+      "rank_wrapped",
+      "volatility_signal"
+    ],
+    "count": 3,
+    "example_expression": "rank((stddev(high, 5) / ts_max(stddev(adv20, 5), 20)))",
+    "concept_tag": "hybrid",
+    "fitness": null,
+    "train_sharpe": -999.0,
+    "test_sharpe": -999.0,
+    "rejection_reason": "insufficient_signal_coverage",
+    "operator_failure_counts": {
+      "rank": 546,
+      "stddev": 258,
+      "ts_max": 97
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539,
+      "volatility_signal": 258
+    }
+  },
+  {
+    "signature": [
+      "low",
+      "rank",
+      "ts_mean",
+      "volume",
+      "rank_wrapped"
+    ],
+    "count": 3,
+    "example_expression": "rank((low - ts_mean(volume, 20)))",
+    "concept_tag": "volume",
+    "fitness": 0.08486440587799425,
+    "train_sharpe": 1.900471066580973,
+    "test_sharpe": -2.4260044913132135,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  },
+  {
+    "signature": [
+      "close",
+      "high",
+      "rank",
+      "ts_mean",
+      "rank_wrapped"
+    ],
+    "count": 3,
+    "example_expression": "rank((close - ts_mean(high, 10)))",
+    "concept_tag": "reversal",
+    "fitness": 0.0332694042787613,
+    "train_sharpe": 0.4891903290002177,
+    "test_sharpe": 2.5052937051133024,
+    "rejection_reason": "brain_sharpe_fail",
+    "operator_failure_counts": {
+      "rank": 546,
+      "ts_mean": 201
+    },
+    "structure_failure_counts": {
+      "rank_wrapped": 539
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "next_generation": 1,
+  "archive": [],
+  "population": [
+    "rank(covariance(rank(close), rank(volume), 60))",
+    "rank((-(close - ts_mean(close, 10))))",
+    "rank(ts_rank(close, 60))",
+    "rank(stddev(returns, 20))",
+    "rank((sign(correlation(close, volume, 20)) + ts_rank(adv20, 20)))"
+  ]
+}

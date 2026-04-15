@@ -1,0 +1,17 @@
+{
+  "next_generation": 3,
+  "archive": [],
+  "population": [
+    "rank(ts_rank((returns - ts_delay(returns, 10)), 60))",
+    "rank(ts_rank((returns - delta(open, 5)), 5))",
+    "rank(ts_rank((close - stddev(close, 5)), 5))",
+    "rank(ts_rank((adv20 - ts_mean(close, 5)), 5))",
+    "rank(ts_rank((close - ts_delay(volume, 10)), 60))",
+    "rank(ts_rank((returns - ts_delay(close, 20)), 20))",
+    "rank(ts_rank((volume - ts_rank(close, 5)), 5))",
+    "rank(ts_rank((close - delta(close, 5)), 5))",
+    "rank(ts_rank((open - delta(close, 10)), 20))",
+    "rank(ts_rank((vwap - ts_delay(close, 10)), 60))"
+  ],
+  "adaptive_exploration": 0.6799999999999998
+}

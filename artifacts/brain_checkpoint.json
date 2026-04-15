@@ -1,0 +1,11 @@
+{
+  "next_generation": 2,
+  "archive": [
+    "(rank(ts_rank((close / ts_mean(close, 10)), 3)) + rank(ts_std_dev(ts_std_dev(returns, 10), 15)))",
+    "(rank(zscore(ts_std_dev((close / ts_mean(close, 10)), 3))) + rank(delta(returns, 5)))",
+    "(rank(zscore(ts_std_dev(returns, 3))) + rank(zscore(volume)))"
+  ],
+  "population": [
+    "(rank(zscore(ts_std_dev((close / ts_mean(close, 10)), 3))) + rank(delta(returns, 5)))"
+  ]
+}

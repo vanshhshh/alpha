@@ -1,0 +1,19 @@
+{
+  "next_generation": 3,
+  "archive": [
+    "(rank(ts_rank(volume, 10)) * rank(ts_std_dev(returns, 5)))",
+    "rank((close / ts_mean(close, 5)))",
+    "rank(((volume / ts_mean(close, 5)) * ts_std_dev((rank(returns) - rank(delay(returns, 10))), 15)))",
+    "rank((((volume / ts_mean(close, 5)) * rank(ts_std_dev(returns, 5))) * delta(((rank(returns) - rank(delay(rank(returns), 15))) - rank(delay(returns, 10))), 15)))",
+    "delay(rank((rank(((volume / ts_mean(volume, 5)) * ts_std_dev(ts_argmax(returns, 10), 10))) - rank(delay(delta(close, 15), 3)))), 3)",
+    "(rank(ts_rank((rank(volume) - rank(delay(volume, 10))), 10)) * rank(delay(returns, 5)))"
+  ],
+  "population": [
+    "(rank(ts_rank(volume, 10)) * rank(ts_std_dev(returns, 5)))",
+    "rank((close / ts_mean(close, 5)))",
+    "rank(((volume / ts_mean(close, 5)) * ts_std_dev((rank(returns) - rank(delay(returns, 10))), 15)))",
+    "rank((((volume / ts_mean(close, 5)) * rank(ts_std_dev(returns, 5))) * delta(((rank(returns) - rank(delay(rank(returns), 15))) - rank(delay(returns, 10))), 15)))",
+    "delay(rank((rank(((volume / ts_mean(volume, 5)) * ts_std_dev(ts_argmax(returns, 10), 10))) - rank(delay(delta(close, 15), 3)))), 3)",
+    "(rank(ts_rank((rank(volume) - rank(delay(volume, 10))), 10)) * rank(delay(returns, 5)))"
+  ]
+}

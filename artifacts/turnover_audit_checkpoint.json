@@ -1,0 +1,9 @@
+{
+  "next_generation": 1,
+  "archive": [
+    "rank(stddev(returns, 60))"
+  ],
+  "population": [
+    "rank(stddev(returns, 60))"
+  ]
+}

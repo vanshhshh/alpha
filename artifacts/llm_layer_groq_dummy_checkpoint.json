@@ -1,0 +1,10 @@
+{
+  "next_generation": 1,
+  "archive": [],
+  "population": [
+    "rank(((close - vwap) * (volume / adv20)))",
+    "rank((-(close - ts_mean(close, 20))))",
+    "rank(ts_rank((close - ts_delay(close, 10)), 20))"
+  ],
+  "adaptive_exploration": 0.75
+}
